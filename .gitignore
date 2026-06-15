@@ -1,0 +1,13 @@
+yt-dlp.exe
+tools/yt-dlp.exe
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.part
+*.ytdl
+subtitles/*.vtt
+output/*.md
+codex_subtitles_md/
+三師爸_codex字幕/
